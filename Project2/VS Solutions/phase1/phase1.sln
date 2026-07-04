@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37027.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "phase1", "phase1\phase1.vcxproj", "{B2A07BEC-953E-4619-9A8C-2D3B62199943}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|ARM = Release|ARM
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM.ActiveCfg = Debug|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM.Build.0 = Debug|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM.Deploy.0 = Debug|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM64.Build.0 = Debug|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x64.ActiveCfg = Debug|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x64.Build.0 = Debug|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x64.Deploy.0 = Debug|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x86.ActiveCfg = Debug|x86
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x86.Build.0 = Debug|x86
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Debug|x86.Deploy.0 = Debug|x86
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM.ActiveCfg = Release|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM.Build.0 = Release|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM.Deploy.0 = Release|ARM
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM64.ActiveCfg = Release|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM64.Build.0 = Release|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|ARM64.Deploy.0 = Release|ARM64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x64.ActiveCfg = Release|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x64.Build.0 = Release|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x64.Deploy.0 = Release|x64
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x86.ActiveCfg = Release|x86
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x86.Build.0 = Release|x86
+		{B2A07BEC-953E-4619-9A8C-2D3B62199943}.Release|x86.Deploy.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82FDD7D5-32BA-47C7-8CF7-A2E7F26E8D21}
+	EndGlobalSection
+EndGlobal
